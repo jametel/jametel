@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Auxstar, a rave trinket that shares the flow.<br>🌱 I’m currently learning Next.js and other WebDev skills<br>⚡ Fun fact I started learning Java at 9 years old
+🔭 I’m currently working on Auxstar, a rave trinket that shares the flow<br>🌱 I’m currently learning Next.js and other WebDev skills<br>⚡ Fun fact I started learning Java at 9 years old
 
 
 ## 🌐 Socials:
